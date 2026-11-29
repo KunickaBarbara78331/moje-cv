@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Barbara Kunicka</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header>
+    <button type="button" id="theme-toggle" class="btn" aria-pressed="false"><span class="theme-icon" aria-hidden="true">&#x1F319;</span> <span class="theme-label">Tryb ciemny</span></button>
+    <h1>Barbara Kunicka</h1>
+    <p>Software Engineer specjalizująca się w backendzie w Pythonie: Django, mikroserwisy w FastAPI,
+      integracje z zewnętrznymi API i przetwarzanie danych w PySpark na Databricks.
+      Rozwijam się w kierunku full stack - uczę się HTML, CSS i JavaScript, by budować aplikacje od bazy danych po interfejs.</p>
+  </header>
+
+  <main>
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <ul>
+        <li>E-mail: <a href="mailto:barbara.kunicka@example.com">barbara.kunicka@example.com</a></li>
+        <li>GitHub: <a href="https://github.com/KunickaBarbara78331">github.com/KunickaBarbara78331</a></li>
+        <li>Miasto: Warszawa</li>
+      </ul>
+    </section>
+
+    <section id="doswiadczenie" class="wide">
+      <h2>Doświadczenie</h2>
+      <button type="button" id="toggle-experience" class="btn" aria-expanded="true" aria-controls="experience-list">Ukryj szczegóły</button>
+      <div id="experience-list">
+      <article>
+        <h3>Software Engineer - Bardzo Spoko Startup sp z o.o.</h3>
+        <p><time datetime="2024-04">04.2024</time> - obecnie</p>
+        <ul>
+          <li>Rozwój aplikacji w Django oraz projektowanie mikroserwisów w FastAPI.</li>
+          <li>Integracje z zewnętrznymi API (REST, OAuth2, webhooki) - obsługa błędów, ponawianie żądań, limity zapytań.</li>
+          <li>Przetwarzanie dużych zbiorów danych w PySpark na platformie Databricks.</li>
+          <li>Code review i współpraca z zespołami frontendu przy projektowaniu kontraktów API.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Python Developer - Wymyślona Firma</h3>
+        <p><time datetime="2022-06">06.2022</time> - <time datetime="2024-03">03.2024</time></p>
+        <ul>
+          <li>Budowa REST API w Django REST Framework dla wewnętrznych systemów raportowych.</li>
+          <li>Modelowanie danych i optymalizacja zapytań w PostgreSQL.</li>
+          <li>Zadania asynchroniczne w Celery, konteneryzacja usług w Dockerze.</li>
+          <li>Testy jednostkowe i integracyjne w pytest, pipeline'y CI.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Junior Python Developer - Firma na start</h3>
+        <p><time datetime="2021-03">03.2021</time> - <time datetime="2022-05">05.2022</time></p>
+        <ul>
+          <li>Skrypty ETL w Pythonie i pandas do zasilania hurtowni danych.</li>
+          <li>Automatyzacja raportów i pobierania danych z zewnętrznych źródeł.</li>
+          <li>Utrzymanie prostego panelu administracyjnego w Django.</li>
+        </ul>
+      </article>
+      </div>
+    </section>
+
+    <section id="wyksztalcenie">
+      <h2>Wykształcenie</h2>
+      <article>
+        <h3>Akademia Finansów i Biznesu Vistula - Informatyka</h3>
+        <p><time datetime="2024">2024</time> - obecnie, studia I stopnia</p>
+      </article>
+    </section>
+
+    <section id="umiejetnosci">
+      <h2>Umiejętności</h2>
+      <div class="filters" role="group" aria-label="Filtruj umiejętności">
+        <button type="button" class="btn filter active" data-filter="all">Wszystkie</button>
+        <button type="button" class="btn filter" data-filter="backend">Backend</button>
+        <button type="button" class="btn filter" data-filter="data">Dane</button>
+        <button type="button" class="btn filter" data-filter="frontend">Frontend</button>
+        <button type="button" class="btn filter" data-filter="tools">Narzędzia</button>
+      </div>
+      <ul class="skills">
+        <li data-category="backend">Python</li>
+        <li data-category="backend">Django | Django REST Framework</li>
+        <li data-category="backend">FastAPI</li>
+        <li data-category="backend">Integracje REST API</li>
+        <li data-category="data">PySpark</li>
+        <li data-category="data">Databricks</li>
+        <li data-category="backend">SQL | PostgreSQL</li>
+        <li data-category="tools">Docker</li>
+        <li data-category="tools">Git</li>
+        <li data-category="frontend">HTML5</li>
+        <li data-category="frontend">CSS3</li>
+        <li data-category="frontend">JavaScript (w trakcie nauki)</li>
+      </ul>
+      <p id="skills-count" class="muted"></p>
+    </section>
+
+    <section id="jezyki">
+      <h2>Języki</h2>
+      <ol>
+        <li>Polski : ojczysty</li>
+        <li>Angielski : C1</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nazwy firm i dane kontaktowe są przykładowe. Zadanie na zajęcia „Podstawy programowania stron internetowych”.</p>
+  </footer>
+</body>
+</html>
