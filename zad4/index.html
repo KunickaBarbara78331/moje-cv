@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header>
+    <button type="button" id="theme-toggle" class="btn" aria-pressed="false"><span class="theme-icon" aria-hidden="true">&#x1F319;</span> <span class="theme-label">Tryb ciemny</span></button>
+    <h1 id="cv-name">CV</h1>
+    <p id="cv-summary"></p>
+  </header>
+
+  <main>
+    <p id="status" class="status wide" role="status" aria-live="polite">Ładowanie danych CV…</p>
+
+    <section id="kontakt" hidden>
+      <h2>Kontakt</h2>
+      <ul id="contact-list"></ul>
+    </section>
+
+    <section id="doswiadczenie" class="wide" hidden>
+      <h2>Doświadczenie</h2>
+      <button type="button" id="toggle-experience" class="btn" aria-expanded="true" aria-controls="experience-list">Ukryj szczegóły</button>
+      <div id="experience-list"></div>
+    </section>
+
+    <section id="wyksztalcenie" hidden>
+      <h2>Wykształcenie</h2>
+      <div id="education-list"></div>
+    </section>
+
+    <section id="umiejetnosci" hidden>
+      <h2>Umiejętności</h2>
+      <div id="filters" class="filters" role="group" aria-label="Filtruj umiejętności"></div>
+      <ul id="skills-list" class="skills"></ul>
+      <p id="skills-count" class="muted"></p>
+    </section>
+
+    <section id="jezyki" hidden>
+      <h2>Języki</h2>
+      <ol id="languages-list"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nazwy firm i dane kontaktowe są przykładowe. Zadanie na zajęcia „Podstawy programowania stron internetowych”.</p>
+  </footer>
+</body>
+</html>

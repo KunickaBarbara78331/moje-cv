@@ -1,0 +1,126 @@
+{
+  "name": "Barbara Kunicka",
+  "summary": "Software Engineer specjalizująca się w backendzie w Pythonie: Django, mikroserwisy w FastAPI, integracje z zewnętrznymi API i przetwarzanie danych w PySpark na Databricks. Rozwijam się w kierunku full stack - uczę się HTML, CSS i JavaScript, by budować aplikacje od bazy danych po interfejs.",
+  "contact": [
+    {
+      "label": "E-mail",
+      "text": "barbara.kunicka@example.com",
+      "url": "mailto:barbara.kunicka@example.com"
+    },
+    {
+      "label": "GitHub",
+      "text": "github.com/KunickaBarbara78331",
+      "url": "https://github.com/KunickaBarbara78331"
+    },
+    {
+      "label": "Miasto",
+      "text": "Warszawa"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Software Engineer",
+      "company": "Bardzo Spoko Startup sp z o.o.",
+      "from": "04.2024",
+      "to": "obecnie",
+      "tasks": [
+        "Rozwój aplikacji w Django oraz projektowanie mikroserwisów w FastAPI.",
+        "Integracje z zewnętrznymi API (REST, OAuth2, webhooki) - obsługa błędów, ponawianie żądań, limity zapytań.",
+        "Przetwarzanie dużych zbiorów danych w PySpark na platformie Databricks.",
+        "Code review i współpraca z zespołami frontendu przy projektowaniu kontraktów API."
+      ]
+    },
+    {
+      "position": "Python Developer",
+      "company": "Wymyślona Firma",
+      "from": "06.2022",
+      "to": "03.2024",
+      "tasks": [
+        "Budowa REST API w Django REST Framework dla wewnętrznych systemów raportowych.",
+        "Modelowanie danych i optymalizacja zapytań w PostgreSQL.",
+        "Zadania asynchroniczne w Celery, konteneryzacja usług w Dockerze.",
+        "Testy jednostkowe i integracyjne w pytest, pipeline'y CI."
+      ]
+    },
+    {
+      "position": "Junior Python Developer",
+      "company": "Firma na start",
+      "from": "03.2021",
+      "to": "05.2022",
+      "tasks": [
+        "Skrypty ETL w Pythonie i pandas do zasilania hurtowni danych.",
+        "Automatyzacja raportów i pobierania danych z zewnętrznych źródeł.",
+        "Utrzymanie prostego panelu administracyjnego w Django."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Akademia Finansów i Biznesu Vistula",
+      "field": "Informatyka",
+      "from": "2024",
+      "to": "obecnie",
+      "level": "studia I stopnia"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "category": "backend"
+    },
+    {
+      "name": "Django | Django REST Framework",
+      "category": "backend"
+    },
+    {
+      "name": "FastAPI",
+      "category": "backend"
+    },
+    {
+      "name": "Integracje REST API",
+      "category": "backend"
+    },
+    {
+      "name": "SQL | PostgreSQL",
+      "category": "backend"
+    },
+    {
+      "name": "PySpark",
+      "category": "data"
+    },
+    {
+      "name": "Databricks",
+      "category": "data"
+    },
+    {
+      "name": "HTML5",
+      "category": "frontend"
+    },
+    {
+      "name": "CSS3",
+      "category": "frontend"
+    },
+    {
+      "name": "JavaScript (w trakcie nauki)",
+      "category": "frontend"
+    },
+    {
+      "name": "Docker",
+      "category": "tools"
+    },
+    {
+      "name": "Git",
+      "category": "tools"
+    }
+  ],
+  "categories": {
+    "backend": "Backend",
+    "data": "Dane",
+    "frontend": "Frontend",
+    "tools": "Narzędzia"
+  },
+  "languages": [
+    "Polski : ojczysty",
+    "Angielski : C1"
+  ]
+}
